@@ -345,5 +345,15 @@
         sparkle:edSignature="jNZt3+UOf/ufUM6SRTbcrSANbE9A7fETFQg0Lrpw16IxljY2JdfjhnaNXt/M0Z6UdTu02vxpOPOVphCEXy9WBg==" length="3242480"
         type="application/octet-stream"/>
     </item>
+        <item>
+      <title>Version 0.5.1</title>
+      <pubDate>Wed, 30 Dec 2026 02:48:47 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <enclosure
+        url="https://github.com/mikaelweiss/timbre-releases/releases/download/v0.5.1/Timbre.dmg"
+        sparkle:edSignature="TceZvMnIf+cRkO9ZctRKeK3eNiAISPJTrvOPBLBKGxXAyHZpZUf6hNGRBZFmKGx5E6xaGx1yhNMEwSZiy14SAQ==" length="3300742"
+        type="application/octet-stream"/>
+    </item>
     </channel>
 </rss>
